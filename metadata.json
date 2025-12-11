@@ -1,0 +1,5 @@
+{
+  "name": "TeachTime Pro",
+  "description": "A comprehensive Teacher-Student management system featuring role-based access (Admin, Teacher, Coordinator), complex auto-scheduling, attendance tracking with newcomer analytics, and AI-powered performance reporting.",
+  "requestFramePermissions": []
+}
