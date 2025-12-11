@@ -1,0 +1,24 @@
+{
+  "short_name": "EduTrack",
+  "name": "EduTrack Pro",
+  "description": "Professional Teacher-Student management dashboard for schools.",
+  "id": "com.edutrack.pro",
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "https://unpkg.com/lucide-static@0.344.0/icons/layout-dashboard.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://unpkg.com/lucide-static@0.344.0/icons/layout-dashboard.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ]
+}
